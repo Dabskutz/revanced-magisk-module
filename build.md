@@ -1,22 +1,22 @@
 GooglePhotos: 7.92.0.977185651  
-Music-Morphe (arm64-v8a): 9.15.51  
-Music-Morphe (arm-v7a): 9.15.51  
-Reddit-Morphe: 2026.24.0  
-Twitter: 12.29.1-prod.01  
-YouTube-Morphe: 21.16.256  
+Music-Morphe (arm64-v8a): 9.30.53  
+Music-Morphe (arm-v7a): 9.30.53  
+Reddit-Morphe: 2026.40.0  
+Twitter: 12.46.1-prod.01  
+YouTube-Morphe: 21.30.216  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: crimera/piko-newx/patches-3.49.0.mpp  
-[Changelog](https://github.com/crimera/piko-newx/releases/tag/v3.49.0)
+Patches: crimera/piko/patches-3.12.0-dev.7.mpp  
+[Changelog](https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7)
 
-Patches: MorpheApp/morphe-patches/patches-1.45.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v1.45.0)
+Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0)
 
-Patches: RookieEnough/De-Vanced/patches-1.5.0.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.5.0)
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-1.18.0-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
